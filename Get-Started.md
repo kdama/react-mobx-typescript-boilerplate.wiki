@@ -30,7 +30,7 @@
 4. リポジトリを `clone` します。
 
     ```sh
-    > git clone https://github.com/ricoh/react-mobx-typescript-boilerplate
+    > git clone https://github.com/kdama/react-mobx-typescript-boilerplate
     > cd react-mobx-typescript-boilerplate
     ```
 
